@@ -1,6 +1,13 @@
 # hive-rss
 
+<!-- hive-badges -->
+
 [![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-rss.svg)](https://clojars.org/io.github.hive-agi/hive-rss)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-rss)](https://cljdoc.org/d/io.github.hive-agi/hive-rss/CURRENT)
+[![release](https://github.com/hive-agi/hive-rss/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-rss/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
 
 RSS and Atom feeds as a hive addon (`hive.rss`). It subscribes to feeds, polls
 them on a schedule it runs itself, and puts every new item into hive memory,
